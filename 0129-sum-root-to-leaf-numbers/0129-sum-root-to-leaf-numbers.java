@@ -1,39 +1,23 @@
 class Solution {
-    List<String> path = new ArrayList<>();
-
     public int sumNumbers(TreeNode root) {
-        path.clear();
-        StringBuffer sb = new StringBuffer();
-
-        paths(root, sb);
-
-        int sum = 0;
-
-        for (int i = 0; i < path.size(); i++) {
-            sum += Integer.parseInt(path.get(i));
-        }
-
-        return sum;
+        return dfs(root, 0);
     }
 
-    private void paths(TreeNode root, StringBuffer sb) {
+    private int dfs(TreeNode root, int num) {
 
         if (root == null) {
-            return;
+            return 0;
         }
+
+        num = num * 10 + root.val;
 
         if (root.left == null && root.right == null) {
-            sb.append(root.val);
-            path.add(sb.toString());
-            sb.deleteCharAt(sb.length() - 1);
-            return;
+            return num;
         }
 
-        sb.append(root.val);
+        int left = dfs(root.left, num);
+        int right = dfs(root.right, num);
 
-        paths(root.left, sb);
-        paths(root.right, sb);
-
-        sb.deleteCharAt(sb.length() - 1);
+        return left + right;
     }
 }
