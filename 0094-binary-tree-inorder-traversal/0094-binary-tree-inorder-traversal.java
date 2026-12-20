@@ -14,27 +14,22 @@
  * }
  */
 class Solution {
+    
+    List<Integer> ans = new ArrayList<>();
     public List<Integer> inorderTraversal(TreeNode root) {
-        List<Integer> result = new ArrayList<>();
-        class Traverse{
-            Traverse(TreeNode currentNode){
-                if (currentNode == null) {
-                    return;
-                }
-                if(currentNode.left != null){
-                    new Traverse(currentNode.left);
-                }
+        inorder(root);
+      return ans;
+    }
 
-                result.add(currentNode.val);
-
-                if(currentNode.right != null){
-                    new Traverse(currentNode.right);
-                }
-            }
+    private void inorder(TreeNode root){
+        if(root == null){
+            return;
         }
 
-        new Traverse(root);
+        inorder(root.left);
+        ans.add(root.val);
+        inorder(root.right);
 
-        return result;
+        
     }
 }
