@@ -1,24 +1,28 @@
 class Solution {
     public int findCircleNum(int[][] isConnected) {
+       int n = isConnected.length;
+        boolean[] visited = new boolean[n+1];
         int count = 0;
-        int[] visited = new int[isConnected.length];
-
-        for(int i = 0;i<visited.length;i++){
-            if(visited[i] == 0){
-                dfs(i,visited,isConnected);
+        for(int i = 0 ; i<n;i++){
+            if(!visited[i]){
+                dfs(isConnected,visited,i);
                 count++;
             }
         }
 
         return count;
-        
     }
 
-    private void dfs(int i,int[] visited,int[][] isConnected){
-        visited[i] = 1;
-        for(int j = 0;j<isConnected.length;j++){
-            if(isConnected[i][j] == 1 && visited[j] != 1){
-                dfs(j,visited,isConnected);
+    private void dfs(int[][] isConnected ,boolean[] visited , int node  ){
+        if(visited[node]){
+            return;
+        }
+
+        visited[node] = true;
+
+        for(int i = 0;i< isConnected.length;i++){
+            if(isConnected[node][i] == 1 && !visited[i]){
+                dfs(isConnected , visited ,i );
             }
         }
     }
