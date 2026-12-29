@@ -757,6 +757,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0797-all-paths-from-source-to-target](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
@@ -799,6 +800,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0547-number-of-provinces](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0672-bulb-switcher-ii](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0733-flood-fill](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0733-flood-fill/) | Easy |
+| [0797-all-paths-from-source-to-target](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
@@ -835,6 +837,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0207-course-schedule](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0210-course-schedule-ii](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0210-course-schedule-ii/) | Medium |
 | [0547-number-of-provinces](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -1026,6 +1029,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0113-path-sum-ii](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0113-path-sum-ii/) | Medium |
 | [0257-binary-tree-paths](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0257-binary-tree-paths/) | Easy |
 | [0494-target-sum](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0494-target-sum/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -1073,6 +1077,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0797-all-paths-from-source-to-target](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0797-all-paths-from-source-to-target/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 ## Kosaraju's Algorithm
 | Problem Name | Difficulty |
