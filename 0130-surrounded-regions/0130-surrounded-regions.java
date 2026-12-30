@@ -1,80 +1,82 @@
 class Solution {
-   class Pair{
-    int row;
-    int col;
-    Pair(int row,int col){
-        this.row = row;
-        this.col = col;
+    class Node{
+        int i;
+        int j;
+
+        public Node(int i , int j){
+            this.i = i;
+            this.j = j;
+        }
     }
-   }
     public void solve(char[][] board) {
-        int rows = board.length;
-    int cols = board[0].length;
+        int n = board.length;
+        int m = board[0].length;
 
-    for (int i = 0; i < rows; i++) {
-        if (board[i][0] == 'O') {
-            bfs(board, i, 0);
-        }
-
-        if (board[i][cols - 1] == 'O') {
-            bfs(board, i, cols - 1);
-        }
-    }
-
-    for (int j = 0; j < cols; j++) {
-        if (board[0][j] == 'O') {
-            bfs(board, 0, j);
-        }
-
-        if (board[rows - 1][j] == 'O') {
-            bfs(board, rows - 1, j);
-        }
-    }
-
-    for (int i = 0; i < rows; i++) {
-        for (int j = 0; j < cols; j++) {
-
-            if (board[i][j] == 'O') {
-                board[i][j] = 'X';
+        for(int i =0;i<m;i++){
+            // First Row
+            if(board[0][i] == 'O'){
+                bfs(board , 0 ,i);
             }
-
-            else if (board[i][j] == '1') {
-                board[i][j] = 'O';
+            // Last Row
+            if(board[n-1][i] == 'O'){
+                bfs(board , n-1,i);
             }
         }
+
+         for(int i =0;i<n;i++){
+            // First Column
+            if(board[i][0] == 'O'){
+                bfs(board , i ,0);
+            }
+            // Last Column
+            if(board[i][m-1] == 'O'){
+                bfs(board,i,m-1);
+            }
+        }
+
+        for(int i =0;i<n;i++){
+            for(int j = 0;j<m;j++){
+
+                if(board[i][j] == 'O'){
+                    board[i][j] = 'X';
+                }
+
+                if(board[i][j] == '#'){
+                    board[i][j] = 'O';
+                }
+            }
+        }
+
+
     }
-    }
 
-    private void bfs(char[][] board, int row, int col) {
+    private void bfs(char[][] board , int i , int j){
+        int n = board.length;
+        int m = board[0].length;
+        Node node = new Node(i,j);
+        Queue<Node> que = new LinkedList<>();
 
-    Queue<Pair> que = new LinkedList<>();
+        que.offer(node);
 
-    board[row][col] = '1';
-    que.offer(new Pair(row, col));
+        int[] dr = {-1,0,1,0};
 
-    int[] dr = {-1, 0, 1, 0};
-    int[] dc = {0, -1, 0, 1};
+        int[] dc = {0,-1,0,1};
+         board[i][j] = '#';
+        while(!que.isEmpty()){
+            Node  newNode = que.poll();
+            for(int k = 0;k<4;k++){
+                int nrow = newNode.i + dr[k];
+                int ncol = newNode.j + dc[k];
 
-    while (!que.isEmpty()) {
+                if(nrow >=0 && nrow < n
+                    && ncol >=0 && ncol < m
+                    && board[nrow][ncol] == 'O'
+                ){
+                   board[nrow][ncol] = '#';
 
-        Pair p = que.poll();
-
-        for (int i = 0; i < 4; i++) {
-
-            int nr = p.row + dr[i];
-            int nc = p.col + dc[i];
-
-            if (
-                nr >= 0 &&
-                nr < board.length &&
-                nc >= 0 &&
-                nc < board[0].length &&
-                board[nr][nc] == 'O'
-            ) {
-                board[nr][nc] = '1';
-                que.offer(new Pair(nr, nc));
+                   que.offer(new Node(nrow , ncol));
+                }
             }
         }
     }
-}
 }
