@@ -1,71 +1,101 @@
 class Solution {
-    class Pair{
-        int row;
-        int col;
-        Pair(int row,int col){
-            this.row = row;
-            this.col = col;
+
+    class Node {
+        int i;
+        int j;
+
+        public Node(int i, int j) {
+            this.i = i;
+            this.j = j;
         }
     }
+
+    static int[] dr = {-1, 0, 1, 0};
+    static int[] dc = {0, -1, 0, 1};
+
     public List<List<Integer>> pacificAtlantic(int[][] heights) {
+
         List<List<Integer>> ans = new ArrayList<>();
-              int rows = heights.length;
-        int cols = heights[0].length;
 
-        boolean[][] pacific = new boolean[rows][cols];
-        boolean[][] atlantic = new boolean[rows][cols];
-        for (int i = 0; i < rows; i++) {
+        int n = heights.length;
+        int m = heights[0].length;
 
-            if (!pacific[i][0]) {
-                bfs(heights, pacific, i, 0);
-            }
+        boolean[][] pacific = new boolean[n][m];
+        boolean[][] atlantic = new boolean[n][m];
 
-            if (!atlantic[i][cols - 1]) {
-                bfs(heights, atlantic, i, cols - 1);
-            }
+        Queue<Node> pacificQue = new LinkedList<>();
+        Queue<Node> atlanticQue = new LinkedList<>();
+
+        for (int i = 0; i < n; i++) {
+
+            pacific[i][0] = true;
+            pacificQue.offer(new Node(i, 0));
+
+            atlantic[i][m - 1] = true;
+            atlanticQue.offer(new Node(i, m - 1));
         }
 
-       
-        for (int j = 0; j < cols; j++) {
+    
+        for (int j = 0; j < m; j++) {
 
             if (!pacific[0][j]) {
-                bfs(heights, pacific, 0, j);
+                pacific[0][j] = true;
+                pacificQue.offer(new Node(0, j));
             }
 
-            if (!atlantic[rows - 1][j]) {
-                bfs(heights, atlantic, rows - 1, j);
+            if (!atlantic[n - 1][j]) {
+                atlantic[n - 1][j] = true;
+                atlanticQue.offer(new Node(n - 1, j));
             }
         }
 
-        for (int i = 0; i < rows; i++) {
-            for (int j = 0; j < cols; j++) {
+      
+        helper(heights, pacificQue, pacific);
+        helper(heights, atlanticQue, atlantic);
+
+        
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
 
                 if (pacific[i][j] && atlantic[i][j]) {
-                    ans.add(Arrays.asList(i, j));
+
+                    List<Integer> list = new ArrayList<>();
+                    list.add(i);
+                    list.add(j);
+
+                    ans.add(list);
                 }
             }
         }
-        
 
         return ans;
     }
 
-    private void bfs(int[][] heights , boolean[][] ocean , int i ,int j){
-        ocean[i][j] = true;
-        Queue<Pair> que = new LinkedList<>();
-        Pair p = new Pair(i,j);
-        que.offer(p);
-        while(!que.isEmpty()){
-            Pair np = que.poll();
-            int[] dr = {-1,0,1,0};
-            int[] dc = {0,-1,0,1};
-            for(int k =0;k<4;k++){
-                int nrow = np.row + dr[k];
-                int ncol = np.col + dc[k];
+    private void helper(int[][] heights,
+                        Queue<Node> que,
+                        boolean[][] visited) {
 
-                if(nrow >= 0 && nrow < heights.length && ncol >= 0 && ncol < heights[nrow].length && heights[nrow][ncol] >= heights[np.row][np.col] && !ocean[nrow][ncol]){
-                    ocean[nrow][ncol] = true;
-                    que.offer(new Pair(nrow,ncol));
+        int n = heights.length;
+        int m = heights[0].length;
+
+        while (!que.isEmpty()) {
+
+            Node current = que.poll();
+
+            for (int k = 0; k < 4; k++) {
+
+                int nrow = current.i + dr[k];
+                int ncol = current.j + dc[k];
+
+                if (nrow >= 0 && nrow < n
+                    && ncol >= 0 && ncol < m
+                    && !visited[nrow][ncol]
+                    && heights[nrow][ncol] >=
+                       heights[current.i][current.j]) {
+
+                    visited[nrow][ncol] = true;
+
+                    que.offer(new Node(nrow, ncol));
                 }
             }
         }
