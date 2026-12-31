@@ -853,6 +853,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0841-keys-and-rooms](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1361-validate-binary-tree-nodes](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
+| [1791-find-center-of-star-graph](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [2076-process-restricted-friend-requests](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
