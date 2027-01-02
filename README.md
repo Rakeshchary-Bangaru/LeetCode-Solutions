@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1796-second-largest-digit-in-a-string](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -287,6 +288,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1357-apply-discount-every-n-orders](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1381-design-a-stack-with-increment-operation](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1472-design-browser-history](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1472-design-browser-history/) | Medium |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -491,6 +493,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1882-process-tasks-using-servers](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -787,6 +790,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1559-detect-cycles-in-2d-grid](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -838,6 +842,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1559-detect-cycles-in-2d-grid](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1559-detect-cycles-in-2d-grid/) | Medium |
 | [1971-find-if-path-exists-in-graph](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1971-find-if-path-exists-in-graph/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1992-find-all-groups-of-farmland/) | Medium |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
@@ -944,6 +949,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1361-validate-binary-tree-nodes](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1361-validate-binary-tree-nodes/) | Medium |
 | [1367-linked-list-in-binary-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1367-linked-list-in-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1993-operations-on-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1993-operations-on-tree/) | Medium |
 | [2476-closest-nodes-queries-in-a-binary-search-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2476-closest-nodes-queries-in-a-binary-search-tree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
