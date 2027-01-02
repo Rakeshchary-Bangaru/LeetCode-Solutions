@@ -67,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0992-subarrays-with-k-different-integers](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -239,6 +240,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1202-smallest-string-with-swaps](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1312-minimum-insertion-steps-to-make-a-string-palindrome](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1312-minimum-insertion-steps-to-make-a-string-palindrome/) | Hard |
 | [1544-make-the-string-great](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1544-make-the-string-great/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Rakeshchary-Bangaru/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
